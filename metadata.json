@@ -1,0 +1,6 @@
+{
+  "name": "FF Stealth Panel",
+  "description": "An educational offline training aid for practice and simulation, featuring a drag-and-drop simulated head lock, auto shooter delay configuration, irregular detection interval adjustments, low-resolution visual optimization concepts, and a local simulated target arena.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

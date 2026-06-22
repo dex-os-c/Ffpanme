@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FF Stealth Panel</string>
+    <string name="accessibility_description">Used strictly for simulated offline single-player aim feedback training inside practice arenas.</string>
+</resources>
